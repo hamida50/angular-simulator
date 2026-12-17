@@ -1,3 +1,4 @@
+import './training';
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Color } from '../enums/Color';
