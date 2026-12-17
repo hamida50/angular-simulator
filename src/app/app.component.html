@@ -1,1 +1,46 @@
-<h1 style="display: flex; justify-content: center; font-family: sans-serif;">NGX SIMULATOR</h1>
+<header class="header">
+  <div class="logo-wrapper">
+    <img src="Vector.png" alt="Горы" />
+    <span>{{ companyName }}</span>
+  </div>
+
+  <nav class="menu">
+    <a href="#">Главная</a>
+    <a href="#">Про гида</a>
+    <a href="#">Программа тура</a>
+    <a href="#">Стоимость</a>
+    <a href="#">Блог</a>
+    <a href="#">Контакты</a>
+  </nav>
+  <button class="header-button">Консультация</button>
+</header>
+
+<section class="hero">
+  <h1>Насладись прогулкой в горах с командой единомышленников</h1>
+
+  <div class="search-panel">
+    <div class="search-inner">
+      <div class="search-field">
+        <label>Локация для тура</label>
+        <span>Выберите из списка</span>
+      </div>
+
+      <div class="search-field">
+        <label>Дата похода</label>
+        <span>Укажите дату</span>
+      </div>
+
+      <div class="search-field">
+        <label>Участники</label>
+        <span>Выберите из списка</span>
+      </div>
+
+      <div class="search-field">
+        <button class="find-button">Найти программу</button>
+      </div>
+    </div>
+  </div>
+
+  <p>Количество посещений: {{ visitCount }}</p>
+  <p>Последнее посещение: {{ lastVisit }}</p>
+</section>
