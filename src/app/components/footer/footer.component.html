@@ -1,0 +1,56 @@
+<footer class="footer">
+    <section class="newsletter">
+      <div class="newsletter-info">
+        <span class="newsletter-label">актуально</span>
+        <p>Получайте полезные рассылки о путешествиях.</p>
+      </div>
+
+      <div class="newsletter-form">
+        <label for="email">Введите e-mail адрес</label>
+        <div class="newsletter-controls">
+          <input
+            id="email"
+            type="email"
+            [(ngModel)]="liveText"
+            placeholder="Введите e-mail адрес"
+          />
+          <button [disabled]="!liveText.trim()">Подписаться на новости</button>
+        </div>
+        <p>
+          Подписываясь на новости, вы автоматически соглашаетесь с условиями обработки персональных
+          данных и правилами рекламных рассылок.
+        </p>
+        <span>{{ liveText }}</span>
+      </div>
+    </section>
+
+    <div class="footer-col footer-col-1">
+      <h3>Компания «РумТибет»</h3>
+      <p>
+        Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух
+        тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.
+      </p>
+      <div class="footer-contacts">
+        <a href="mailto:info@domain.com">info@domain.com</a>
+        <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Наши услуги</h3>
+      <a href="#">Прогулки в горы летом</a>
+      <a href="#">Зимние походы в горы</a>
+      <a href="#">Посещение храмов в горах</a>
+      <a href="#">Экстремальные виды туризма</a>
+      <a href="#">Походы в джунглях Амазонии</a>
+      <a href="#">Поездка в Африку</a>
+    </div>
+    <div class="footer-col">
+      <h3>Важно для путешествий</h3>
+      <div class="travel-info">
+        <div class="travel-item">Как собрать в долгий поход</div>
+        <div class="travel-item">Жизненно важные предметы для похода</div>
+        <div class="travel-item">Медицинская страховка, гарантии безопасности</div>
+        <div class="travel-item">Если вы врач — загляните сюда</div>
+      </div>
+    </div>
+  </footer>

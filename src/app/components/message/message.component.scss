@@ -1,0 +1,43 @@
+:host {
+  display: block;
+}
+
+.toast {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px #00000020;
+}
+
+.toast--success {
+  border-left: 5px solid #2e9d50;
+}
+
+.toast--info {
+  border-left: 5px solid #3185c5;
+}
+
+.toast--warning {
+  border-left: 5px solid #e6a23c;
+}
+
+.toast--error {
+  border-left: 5px solid #d9534f;
+}
+
+.toast p {
+  margin: 6px 0 0;
+  color: #666666;
+}
+
+.toast__close {
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
