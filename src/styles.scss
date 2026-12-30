@@ -1321,3 +1321,6 @@ input {
   top: 4px;
   right: 8px;
 }
+body:has(.overlay) {
+  overflow: hidden;
+}
