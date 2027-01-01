@@ -1,16 +1,10 @@
-@if (isLoading) {
-  <div class="loading">
-    <div class="spinner"></div>
-  </div>
-} @else {
-  <app-header />
+<app-loader></app-loader>
+<app-header />
 
-  <main>
-    <router-outlet />
-  </main>
+<main>
+  <router-outlet />
+</main>
 
-  <app-footer />
-}
+<app-footer />
 
 <app-message />
-<app-loader />

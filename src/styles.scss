@@ -1321,6 +1321,7 @@ input {
   top: 4px;
   right: 8px;
 }
-body:has(.overlay) {
+
+.body-scroll {
   overflow: hidden;
 }

@@ -1,3 +1,45 @@
-<p>users-page works!</p>
-<h1 style="text-align: center; padding: 80px 20px">Пользователи</h1>
-<h1 style="text-align: center; padding: 80px 20px">Страница не найдена</h1>
+<section class="users">
+  <h1>Пользователи</h1>
+  <button
+    class="users__reload"
+    type="button"
+    [disabled]="isLoading$ | async"
+    (click)="reloadUsers()"
+  >
+    @if (isLoading$ | async) {
+      Загрузка...
+    } @else {
+      Обновить пользователей
+    }
+  </button>
+
+  @if (users$ | async; as users) {
+    @if (users.length > 0) {
+      <div class="users__list">
+        @for (user of users; track user.id) {
+          <article class="user-card">
+            <h2>{{ user.name }}</h2>
+
+            <p><strong>ID:</strong> {{ user.id }}</p>
+            <p><strong>Логин:</strong> {{ user.username }}</p>
+            <p><strong>Email:</strong> {{ user.email }}</p>
+            <p><strong>Телефон:</strong> {{ user.phone }}</p>
+            <p><strong>Сайт:</strong> {{ user.website }}</p>
+
+            <h3>Адрес</h3>
+            <p>{{ user.address.street }}, {{ user.address.suite }}</p>
+            <p>{{ user.address.city }}, {{ user.address.zipcode }}</p>
+            <p>Координаты: {{ user.address.geo.lat }}, {{ user.address.geo.lng }}</p>
+
+            <h3>Компания</h3>
+            <p><strong>Название:</strong> {{ user.company.name }}</p>
+            <p><strong>Описание:</strong> {{ user.company.catchPhrase }}</p>
+            <p><strong>Деятельность:</strong> {{ user.company.bs }}</p>
+          </article>
+        }
+      </div>
+    } @else {
+      <p>Пользователи не найдены.</p>
+    }
+  }
+</section>
