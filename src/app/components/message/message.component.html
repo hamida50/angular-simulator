@@ -1,5 +1,5 @@
 <div class="toast-list">
-  @for (message of toast.messages(); track message.id) {
+  @for (message of toast.messages$ | async; track message.id) {
     <div [class]="'toast toast--' + message.type">
       <div>
         <strong>{{ message.text }}</strong>

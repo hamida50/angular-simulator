@@ -41,3 +41,43 @@
   font-size: 22px;
   cursor: pointer;
 }
+.toast-list {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toast {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box;
+  width: 350px;
+  min-height: 70px;
+  padding: 14px 40px 14px 16px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  background: #0f172ad9;
+  color: #e8e9eb;
+}
+
+.toast p {
+  margin: 4px 0 0;
+  font-size: 13px;
+}
+
+.toast__close {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
