@@ -1,0 +1,24 @@
+<div class="toast-list">
+  @for (message of toast.messages(); track message.id) {
+    <div [class]="'toast toast--' + message.type">
+      <div>
+        <strong>{{ message.text }}</strong>
+        @switch (message.type) {
+          @case (messageType.Success) {
+            <p>Действие выполнено</p>
+          }
+          @case (messageType.Info) {
+            <p>Обратите внимание на информацию</p>
+          }
+          @case (messageType.Warning) {
+            <p>Проверьте ваши действия</p>
+          }
+          @case (messageType.Error) {
+            <p>Что-то пошло не так</p>
+          }
+        }
+      </div>
+      <button type="button" class="toast__close" (click)="toast.closeMessage(message.id)">×</button>
+    </div>
+  }
+</div>

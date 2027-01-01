@@ -1,0 +1,101 @@
+:host {
+  display: block;
+}
+
+.header {
+  width: 100%;
+  min-height: 156px;
+  box-sizing: border-box;
+  background: #18121e80;
+  padding: 20px 0;
+}
+
+.header-content {
+  max-width: 1180px;
+  min-height: 72px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo-wrapper img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.menu a.active {
+  text-decoration: underline;
+}
+
+.header-button,
+.toggle-button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.header-button {
+  background: #fdfdfd;
+  color: #18121e;
+}
+
+.header-info {
+  max-width: 1180px;
+  margin: 12px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  color: white;
+}
+
+.click-counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.click-counter button {
+  cursor: pointer;
+}
+
+.toggle-button {
+  background: #1a3e3e;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .header-content,
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+.menu a.active {
+  text-decoration: underline;
+}

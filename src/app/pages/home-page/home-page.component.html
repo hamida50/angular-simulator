@@ -1,0 +1,153 @@
+<section class="hero">
+    <h1>Насладись прогулкой в горах с командой единомышленников</h1>
+    <div class="search-panel">
+      <div class="search-inner">
+        <div class="search-field">
+          <label for="location">Локация для тура</label>
+          <select id="location" [(ngModel)]="tourLocation">
+            <option value="">Выберите из списка</option>
+            <option value="Египет">Египет</option>
+            <option value="Турция">Турция</option>
+            <option value="Дубай">Дубай</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label for="date">Дата похода</label>
+          <input id="date" type="date" [(ngModel)]="tourDate" />
+        </div>
+
+        <div class="search-field">
+          <label for="people">Участники</label>
+          <select id="people" [(ngModel)]="tourParticipants">
+            <option value="">Выберите из списка</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <button class="find-button" [disabled]="!tourLocation || !tourDate || !tourParticipants">
+            Найти программу
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <p>Количество посещений: {{ visitCount }}</p>
+    <p>Последнее посещение: {{ lastVisit }}</p>
+  </section>
+
+  <section class="about">
+    <div class="about-images">
+      <img class="about-img-1" src="/image1.jpg" alt="Гора" />
+      <img class="about-img-2" src="/image2.jpg" alt="Домик в горах" />
+    </div>
+
+    <div class="about-content">
+      <h2>О нашем походе</h2>
+
+      <h3>Исследуйте все горные массивы мира вместе с нами</h3>
+
+      <p>
+        Его корни уходят в один фрагмент классической латыни 45 года нашей эры, то есть более двух
+        тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Хэмпден-Сидней, штат
+        Виргиния, взял одно из самых странных слов Lorem ipsum consectetur и занялся его поисками в
+        классической латинской литературе.
+      </p>
+
+      <button class="about-button" (click)="toast.showSuccess('Успешно')">
+        Программа тура
+      </button>
+    </div>
+  </section>
+
+  <section class="advantages">
+    <div class="advantages-text">
+      <span class="advantages-label">наше предложение</span>
+      <h2>Лучшие программы для тебя</h2>
+      <p class="advantages-intro">
+        Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух
+        тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа.
+      </p>
+      @for (item of advantages; track item.title) {
+        <div class="advantage-card">
+          <img class="advantage-icon" src="/icon{{ $index + 1 }}.png" alt="" />
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.description }}</p>
+          </div>
+        </div>
+      }
+      <button
+        class="advantages-button"
+        (click)="toast.showInfo('Полезная информация')"
+      >
+        Стоимость программ
+      </button>
+    </div>
+    <div class="advantages-photos">
+      <img src="/для 3 блока сайта 2.jpg" alt="Фото слева сверху 2" />
+      <img src="/для 3 блока сайта 1.jpg" alt="Фото справа сверху 1" />
+      <img src="/для 3 блока сайта 3.jpg" alt="Фото слева снизу 3" />
+      <img src="/для 3 блока сайта 4.jpg" alt="Фото справа снизу 4" />
+    </div>
+  </section>
+  <section class="popular">
+    <span class="popular-label">по версии отдыхающих</span>
+    <h2>Популярные направления</h2>
+
+    <div class="popular-cards">
+      @for (place of popularPlaces; track place.image) {
+        <div class="popular-card">
+          <img [src]="place.image" [alt]="place.title" />
+        </div>
+      }
+    </div>
+
+    <button
+      class="popular-button"
+      (click)="toast.showError('Произошла ошибка')"
+    >
+      Рейтинг направлений
+    </button>
+  </section>
+  <section class="reviews">
+    <span class="reviews-label">делимся впечатлениями</span>
+    <h2>Блог о путешествиях</h2>
+
+    <div class="reviews-box">
+      @for (card of blogCards; track card.id) {
+        <div class="review-card">
+          <img src="/для 5 блока сайта {{ card.id }}.png" alt="Фото блога{{ card.id }}" />
+          <div class="review-text">
+            <h3>{{ card.title }}</h3>
+            <p>{{ card.text }}</p>
+            <div class="review-bottom">
+              <span class="review-date">01/04/2023</span>
+              <a class="review-link" href="#">Читать статью</a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+    <button
+      type="button"
+      class="reviews-button"
+      (click)="toast.showWarn('Будьте внимательны')"
+    >
+      Другие материалы
+    </button>
+  </section>
+  <section class="report">
+    <span class="report-label">Делимся впечатлениями</span>
+    <h2>Фото-отчет</h2>
+    <div class="report-photos">
+      @for (number of [1, 2, 3, 4, 5, 6]; track number) {
+        <img src="/для 6 блока сайта {{ number }}.png" alt="Фото {{ number }}" />
+      }
+    </div>
+    <button class="report-button">Наш pinterest</button>
+  </section>
+  
